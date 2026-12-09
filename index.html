@@ -7,6 +7,11 @@
 <meta name="description" content="Charm Thai, restoran masakan Thailand autentik di Jl. Soka No. 8, Bandung. No pork, no lard. Reservasi via WhatsApp 0822-3456-9099.">
 <meta property="og:title" content="Charm Thai – Authentic Thai Cuisine, Bandung">
 <meta property="og:image" content="https://glenngmgm.github.io/charmthai/img/hero.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#8c1d22">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"Charm Thai","servesCuisine":"Thai","url":"https://glenngmgm.github.io/charmthai/","image":"https://glenngmgm.github.io/charmthai/img/hero.jpg","telephone":"+6282234569099","email":"charmthaibdg@gmail.com","acceptsReservations":"https://wa.me/6282234569099","sameAs":["https://www.instagram.com/charmthaibdg/"],"address":{"@type":"PostalAddress","streetAddress":"Jl. Soka No. 8, Merdeka, Sumur Bandung","addressLocality":"Bandung","addressRegion":"Jawa Barat","postalCode":"40113","addressCountry":"ID"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday"],"opens":"11:00","closes":"21:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Friday","Saturday","Sunday"],"opens":"11:00","closes":"22:00"}]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -65,8 +70,11 @@
   footer { background:var(--red-dark); color:rgba(247,239,228,.75); font-size:13px; }
   footer div { max-width:1100px; margin:0 auto; padding:28px 24px; display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; }
 
+  .pill { display:none; background:var(--cream); color:var(--red); text-decoration:none; font-weight:600; font-size:13px; padding:8px 14px; border-radius:999px; }
+  .fab { display:none; position:fixed; right:16px; bottom:16px; z-index:20; background:#25d366; color:#fff; text-decoration:none; font-weight:600; padding:14px 18px; border-radius:999px; box-shadow:0 8px 24px rgba(0,0,0,.25); font-size:15px; }
   @media (max-width:820px) {
     .nav nav { display:none; }
+    .pill, .fab { display:inline-block; }
     .hero-in, .about { grid-template-columns:1fr; gap:32px; }
     .hero h1 { font-size:46px; }
     .gallery { grid-template-columns:repeat(2,1fr); }
@@ -87,6 +95,7 @@
       <a href="#kunjungi">Lokasi &amp; Jam</a>
       <a href="https://wa.me/6282234569099">Reservasi</a>
     </nav>
+    <a class="pill" href="https://wa.me/6282234569099?text=Halo%20Charm%20Thai%2C%20saya%20mau%20reservasi%20meja">Reservasi</a>
   </div>
 </header>
 
@@ -118,11 +127,11 @@
 </section>
 
 <section id="tentang" class="about">
-  <img src="img/interior.jpg" alt="Ruang makan Charm Thai yang hangat" loading="lazy">
+  <img src="img/reviews.jpg" alt="Ulasan bintang 5 dari tamu Charm Thai" loading="lazy">
   <div>
     <h2>Tentang Charm Thai</h2>
     <p>Charm Thai menyajikan masakan Thailand autentik di Bandung, dengan resep, bumbu, dan teknik khas Thailand, tanpa babi dan tanpa lard.</p>
-    <p>Ruang makan kami nyaman untuk makan siang santai, makan malam keluarga, hingga merayakan momen spesial. Untuk rombongan atau acara, hubungi kami lewat WhatsApp.</p>
+    <p>Tamu kami memberi ulasan bintang 5 untuk rasa, pelayanan, dan suasana. Ruang makan kami nyaman untuk makan siang santai, makan malam keluarga, hingga merayakan momen spesial. Untuk rombongan atau acara, hubungi kami lewat WhatsApp.</p>
     <p><a class="link" style="color:var(--red);font-weight:500" href="https://www.instagram.com/charmthaibdg/">Ikuti @charmthaibdg di Instagram →</a></p>
   </div>
 </section>
@@ -165,5 +174,6 @@
   </div>
 </footer>
 
+<a class="fab" href="https://wa.me/6282234569099?text=Halo%20Charm%20Thai%2C%20saya%20mau%20reservasi%20meja">💬 Reservasi</a>
 </body>
 </html>
